@@ -1,0 +1,103 @@
+<!DOCTYPE HTML>
+
+<html>
+	<head>
+		<title>Welcome to Hoiana HRMS</title>
+		<link rel="icon" type="image/png" href="Hoiana-Favico.svg"/>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+  body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+  }
+  #countdown {
+    font-size: 2em;
+    color: #FF1493;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff;
+	width: 350px;
+	margin-left: auto;
+    margin-right: auto;
+			}
+  }
+</style>
+	</head>
+	<body class="is-preload">
+		<div id="wrapper">
+			<div id="bg"></div>
+			<div id="overlay"></div>
+			<div id="main">
+
+				<!-- Header -->
+					<header id="header">
+						<h1>Hoiana HRMS Under Construction</h1>
+						<!--<h2>We'll Be Back Soon - Thanks You For Your Patience</h2> -->
+						<h2>STAY TUNED !!!</h2>
+						<nav>
+							<ul>
+								<li><a href="https://www.facebook.com/hoianaresortgolf/" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+								<li><a href="https://www.youtube.com/channel/UCO-egM5ECysyL-xPfgjHm-w?view_as=subscriber%20" class="icon brands fa-youtube"><span class="label">Youtube</span></a></li>
+								<li><a href="https://www.instagram.com/hoiana_resort_golf/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+								<li><a href="https://www.linkedin.com/company/hoiana/" class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
+							</ul>
+						</nav>
+						<div id="countdown"></div>
+
+<script>
+  // Set the target date and time (e.g., December 31, 2025, 23:59:59)
+  const targetDate = new Date("Sep 21, 2025 00:00:00").getTime();
+
+  // Update the countdown every 1 second
+  const x = setInterval(function() {
+
+    // Get the current date and time
+    const now = new Date().getTime();
+
+    // Calculate the time remaining
+    const distance = targetDate - now;
+
+    // Calculate days, hours, minutes, and seconds
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    // Display the result in the element with id="countdown"
+    document.getElementById("countdown").innerHTML = days + "d " + hours + "h "
+    + minutes + "m " + seconds + "s ";
+
+    // If the countdown is over, display a message
+    if (distance < 0) {
+      clearInterval(x);
+      document.getElementById("countdown").innerHTML = "EXPIRED";
+    }
+  }, 1000);
+</script>
+					</header>
+                    
+
+				<!-- Footer -->
+					<footer id="footer">
+						<span class="copyright">&copy; Hoiana: <a href="http://hoiana.com">www.hoiana.com</a></span>
+					</footer>
+				
+			</div
+		</div>
+		<script>
+			window.onload = function() { document.body.classList.remove('is-preload'); }
+			window.ontouchmove = function() { return false; }
+			window.onorientationchange = function() { document.body.scrollTop = 0; }
+		</script>
+
+	</body>
+</html>
